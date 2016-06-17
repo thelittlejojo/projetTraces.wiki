@@ -1,6 +1,6 @@
 Projet trace
 
--Import de traces dans elasticSearch
+- Import de traces dans elasticSearch
 
 - Conception des requêtes via Kibana
 
